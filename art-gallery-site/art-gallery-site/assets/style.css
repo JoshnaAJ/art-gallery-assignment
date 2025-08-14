@@ -1,0 +1,32 @@
+
+:root {
+  --fade-up: fadeInUp 600ms ease both;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f6f9ff, #eef3ff);
+  border-radius: 1.25rem;
+  padding: 3rem 1.5rem;
+  animation: var(--fade-up);
+}
+
+.card.hover-raise {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card.hover-raise:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 1rem 2rem rgba(0,0,0,.08);
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #7aa2ff, #6ee7b7);
+  border: none;
+}
+.btn-gradient:hover { opacity: .9; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.badge-category { text-transform: uppercase; letter-spacing: .05em; }
